@@ -5,7 +5,7 @@ Este projeto marca a conclusão do bootcamp de "Análise de Dados com Excel e Co
 
 ## 🔗 Acesse o Dashboard Interativo
 Você pode visualizar e interagir com o projeto final diretamente pelo link abaixo:
-**[👉 Clique aqui para acessar o Dashboard Finalizado] ([COLE_SEU_LINK_AQUI](https://docs.google.com/spreadsheets/d/1FnthDRRr2ob_JVyDpVmAQ0IUtq-vW9V5fI53aNcnJ0U/edit?usp=sharing))**
+**[👉 Clique aqui para acessar o Dashboard Finalizado] ([Link do Projeto](https://docs.google.com/spreadsheets/d/1FnthDRRr2ob_JVyDpVmAQ0IUtq-vW9V5fI53aNcnJ0U/edit?usp=sharing))**
 
 *(Nota: O Dashboard está configurado como somente leitura para preservar a integridade dos dados, mas os filtros interativos estão funcionais).*
 
